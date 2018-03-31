@@ -1,0 +1,39 @@
+# Topic Ideas
+
+As you are all aware, we need to come up with some topic ideas. Please contribute in the following format:
+
+## Topic Area (for example 'Aviation') 
+### Open Data Sources
+* XYZ API...
+
+### Possible Research Questions
+* Can we reduce waiting times at airports through more efficient queue systems?
+
+***
+To get us started, I have found some APIs which can help us come up with ideas:
+* https://www.computersciencezone.org/50-most-useful-apis-for-developers/
+* Google Maps API: https://developers.google.com/maps/ to be useful, this would need to be combined with other data, but I have found it can come in very useful.
+* Twitter API: https://developer.twitter.com/en/docs. 
+
+
+***
+
+## Aviation
+### Open Data Sources
+* Total of 56 different APIs here: https://www.icao.int/safety/iStars/Pages/API-Data-Service.aspx. I tested this out and it is free to create an account and query it, but I think it may take a bit of work to query entire tables.
+* Flightstats API: https://developer.flightstats.com/products. I havent tried to query this one yet.
+* Flightaware XML: https://flightaware.com/commercial/flightxml/pricing_class.rvt you need to pay for this, however it appears that there may be some good data here.
+
+### Possible Research Questions
+* Can we predict flight delays from weather data?
+
+***
+## Sports Gambling
+### Open Data Sources
+* https://the-odds-api.com/ - Sports odds from the UK and Australia
+* https://football-api.com/ - API of football stats
+
+### Possible Research Questions
+* Can you build a reinforcement learning algorithm that predicts sports mispricing?
+
+
