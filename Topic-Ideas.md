@@ -36,4 +36,17 @@ To get us started, I have found some APIs which can help us come up with ideas:
 ### Possible Research Questions
 * Can you build a reinforcement learning algorithm that predicts sports mispricing?
 
+***
+## UK Food Risk Intelligence
+### Open Data Sources
+* FHRS UK Govt Hygiene Ratings (500k+ records)
+* UK Census 2011
+* National Statistics Postcode Lookup (inc. demographic field)
+* Weather
+* RASFF (European Food Safety Alerts)
 
+### Closed Data Sources
+* predictHQ (Event data)
+
+### Possible Research Questions
+* Predictive Modelling: The FHRS have a program to visit every food establishment from 6 months to 2 years. If you can predict which food establishments are likely to fail an audit, these can be scheduled earlier. This smart scheduling would reduce the number of food borne illnesses (approx 200k cases per year in the UK).
