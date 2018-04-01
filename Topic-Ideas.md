@@ -50,3 +50,13 @@ To get us started, I have found some APIs which can help us come up with ideas:
 
 ### Possible Research Questions
 * Predictive Modelling: The FHRS have a program to visit every food establishment from 6 months to 2 years. If you can predict which food establishments are likely to fail an audit, these can be scheduled earlier. This smart scheduling would reduce the number of food borne illnesses (approx 200k cases per year in the UK).
+
+
+***
+## Titanic Revisited
+### Open Data Sources
+* Titanic dataset
+
+### Possible Research Questions
+* The titanic dataset is a classic dataset in data science. The ship sunk in the late evening, it is likely suspect people were located in their cabins. There isn't feature generation regarding distance from cabin to the 18 lifeboats (geospatial features). Is it possible to produce a better accuracy than anyone else in the world?
+
