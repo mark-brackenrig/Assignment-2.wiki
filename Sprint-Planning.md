@@ -1,7 +1,8 @@
 **Sprint 2 Agenda - 09/04/2018**
 _Meeting Time: 9:00pm-9:30pm_
 * Converge on problem space
-* Confirm communication plan & availability of team members
+* Confirm communication mechanisms & compare availability of team members
+* Agree on meeting times and schedule
 * Formulate outcomes for week (generate, filter, select options for research question)
 
 **Sprint 1 Agenda - 02/04/2018**
