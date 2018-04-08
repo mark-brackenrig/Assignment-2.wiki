@@ -1,3 +1,9 @@
+## Description
+
+This Page is a log of planning sessions to be held at the start of each week. The intention is set out the outcomes expected for the team for the week. Tasks that are created are to be placed in the Project Kanban Board https://github.com/mark-brackenrig/Assignment-2/projects/1
+
+## Log
+
 **Sprint 2 Agenda - 09/04/2018**
 _Meeting Time: 9:00pm-9:30pm_
 * Converge on problem space
