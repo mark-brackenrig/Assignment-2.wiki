@@ -5,16 +5,21 @@ Please be sure to...
 * provide a link to the sample you are sharing (or you can just paste some lines on this page)
 * cite the source
 * include a link to sites where we can find more information about your data set
+
 _A consideration when reviewing this page: these datasets may be suitable across a range of topics ... keep your mind open to creative ideas!_
 ***
 
-## Cut off survey raw data
+## Prior Cut off surveys - raw data
 
 **Data set:** Unweighted data from Cut Off I, II and III surveys
 
 **Original format:** SPSS file
 
 **Alternate formats:** .xlsx (multiple sheets)
+
+**Source:** professional contacts at PIAC.  (Craig Memery, Thea Brae)
+
+**More info:**  Refer to website [PIAC - Energy & Water](https://www.piac.asn.au/projects/energy-and-water/)
 
 ### Content includes ... 
 * Survey questions - coded and descriptive
@@ -28,4 +33,33 @@ Raw data - (working on how to load an image ... sorry)
 ListVariables - 
 
 Source - 
+
+***
+
+## Prior Cut off surveys - Published results
+
+**Data set:** Published reports Cut Off I, Cut Off II, [Cut Off III](https://www.piac.asn.au/wp-content/uploads/13.04.14_final_report.pdf)
+
+**Available formats:** PDF, others on request
+
+**Source:** public website [PIAC - Energy & Water](https://www.piac.asn.au/projects/energy-and-water/)
+
+**More info:**  [Cut Off III](https://www.piac.asn.au/https://www.piac.asn.au/2013/04/11/cut-off-iii-7993/2013/04/11/cut-off-iii-7993/)
+
+### Content includes ... 
+* Analysis of survey results
+* Recommendations for policy change
+
+***
+
+## Current Cut off survey - raw data
+
+**Data set:** Unweighted data from Cut Off IV survey
+
+**Availability:** Survey still in progress, 950+ responses.  Request for access to to raw data under consideration.
+
+**Source:** professional contacts at PIAC.  (Craig Memery, Thea Brae)
+
+**More info:**  Refer to website [PIAC - Energy & Water](https://www.piac.asn.au/projects/energy-and-water/)
+
 ***
