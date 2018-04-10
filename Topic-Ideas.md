@@ -1,22 +1,28 @@
 # Topic Ideas
 
-As you are all aware, we need to come up with some topic ideas. Please contribute in the following format:
+As you are all aware, we need to come up with some topic ideas. Please contribute in the following Markdown format:
 
-## Topic Area (for example 'Aviation') 
-### Open Data Sources
-* XYZ API...
+      ### Topic Area (for example 'Aviation')
+      #### Open/Closed Data Sources
+      * list of data sources and link to loaded sample (eg: XYZ API...)
 
-### Possible Research Questions
-* Can we reduce waiting times at airports through more efficient queue systems?
+     #### Possible Research Questions (eg: Can we reduce waiting times at airports through more efficient queue systems?_
+     * list of questions
+
+     #### Other Considerations
+      Please include your thoughts on why this data set, opportunities for further research in this topic, technical opportunities etc.
+
 
 ***
-To get us started, I have found some APIs which can help us come up with ideas:
+To get us started, Mark has found some APIs which can help us come up with ideas:
 * https://www.computersciencezone.org/50-most-useful-apis-for-developers/
 * Google Maps API: https://developers.google.com/maps/ to be useful, this would need to be combined with other data, but I have found it can come in very useful.
 * Twitter API: https://developer.twitter.com/en/docs. 
-
-
 ***
+***
+
+# Proposed Topics
+Summary: Aviation, Sports and Gambling, UK Food Risk Intelligence, Titanic Revisited, Social Impact of Utility Disconnection
 
 ## Aviation
 ### Open Data Sources
@@ -60,3 +66,42 @@ To get us started, I have found some APIs which can help us come up with ideas:
 ### Possible Research Questions
 * The titanic dataset is a classic dataset in data science. The ship sunk in the late evening, it is likely suspect people were located in their cabins. There isn't feature generation regarding distance from cabin to the 18 lifeboats (geospatial features). Is it possible to produce a better accuracy than anyone else in the world?
 
+***
+## Social Impact of Utility Disconnection
+### Data sources
+* Raw survey data for prior Cut Off reports (2004, 2008, 2012) - source: PIAC, (loading a sample now)
+* Raw survey data for current Cut Off report (2018) - Source: PIAC not released yet, permission being sought 
+* Census and other demographic data - source: [ABS](https://datapacks.censusdata.abs.gov.au/datapacks/) 
+* Published Cut Off reports (2005, 2009, 2013) - source: PIAC (eg: [Cut Off III](https://www.piac.asn.au/wp-content/uploads/13.04.14_final_report.pdf))
+* Media coverage (2005, 2009, 2013)- source: various
+* Current and planned legislation for availability of power/water - source: various, including PIAC
+* NSW Power prices - source: tbc
+
+### Possible Research Questions
+* Can we predict the key reasons for being cut off from power and water under hardship?
+* What evidence can we provide to drive policy change?
+
+### Other Considerations
+#### Why this data set?
+A **powerful story** to tell with **immediate real-world application** and potential to drive policy change.
+A range of opportunities for further research projects.
+
+#### Angles for analysis and validation of findings
+* Incidence of disconnection, profiles of people who get disconnected and the circumstances around their disconnection.  Also consumer challenges and retailer responsiveness around gaining re-connection.
+* Look for correlations between reported barriers to paying power and water bills, available support systems for those in hardship, subject demographics.
+* Compare survey demographics against figures published by ABS.
+
+#### Interesting points for discussion
+Social and political responses to Cut Off report findings.
+Consider whether we can rely on the validity of 2016 census data given the issues with its collection
+Comparison to findings of similar international research. eg: [Cut Off - Ottowa](http://ottawa.ca/calendar/ottawa/citycouncil/hrssc/2004/10-07/ACS2004-CPS-EFA-0003.htm)
+ 
+#### Technical opportunities
+A statistically significant data set with a good selection of variables
+Joining disparate data sets
+Analysis of unstructured data
+
+#### Contacts for expert advice
+Direct access: advocacy (PIAC), ombudsman (EWON) 
+Indirect access: policy makers (Dpt of Energy), community and not for profit organisations and a range of energy retailers.
+***
