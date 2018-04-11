@@ -105,3 +105,23 @@ Analysis of unstructured data
 Direct access: advocacy (PIAC), ombudsman (EWON) 
 Indirect access: policy makers (Dpt of Energy), community and not for profit organisations and a range of energy retailers.
 ***
+
+
+
+***
+## Hotel Reviews in Europe
+### Data sources
+* https://www.kaggle.com/jiashenliu/515k-hotel-reviews-data-in-europe
+* Trip Advisor
+* Twitter
+
+### Possible Research Questions
+* Can we understand the impact of negative reviews on a hotels business
+* Can we identify identify malicious reviews
+
+### Other Considerations
+#### Technical opportunities
+* good mix of structured and unstructured data
+* large dataset
+* lots of missing values
+* geospatial, temporal elements
