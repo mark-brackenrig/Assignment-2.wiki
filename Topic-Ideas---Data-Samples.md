@@ -72,3 +72,13 @@ Source -
 I have included a code sample of 10,000 records in my branch of the repository, we can move this to a folder called "expired data" later on.
 
 I have also included an R script with a very brief usage of the google distance matrix API reader in R. There are a few other tool to connect to google APIs in R as well, but this is one I have used recently (and is super easy to use).
+
+**Data set:** Reviews, listings and availability calendar of AirBnB data set
+
+**Original format:** csv files (zipped)
+
+**Alternate formats:** None really (can save as an .Rdata for compression and ease of loading though)
+
+**Source:** http://insideairbnb.com/get-the-data.html
+
+
