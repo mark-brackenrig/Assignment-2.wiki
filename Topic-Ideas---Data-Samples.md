@@ -63,3 +63,12 @@ Source -
 **More info:**  Refer to website [PIAC - Energy & Water](https://www.piac.asn.au/projects/energy-and-water/)
 
 ***
+
+## AirBnB Data Set
+
+### Potential Research Question
+ Exploring factors that affect vacancy rates, price and positive reviews of AirBnB properties.
+
+I have included a code sample of 10,000 records in my branch of the repository, we can move this to a folder called "expired data" later on.
+
+I have also included an R script with a very brief usage of the google distance matrix API reader in R. There are a few other tool to connect to google APIs in R as well, but this is one I have used recently (and is super easy to use).
