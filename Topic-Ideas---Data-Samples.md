@@ -81,4 +81,10 @@ I have also included an R script with a very brief usage of the google distance 
 
 **Source:** http://insideairbnb.com/get-the-data.html
 
+## Potentially to difficult to do BUTTTT Scientific data sets
 
+Taking Kirsty's advice on board I went looking for a new data set in the scientific realm. Advantages here is that there will be a lot of unanswered questions and a great data set to work from.
+
+I found this resource: https://www.opensciencedatacloud.org/publicdata/
+
+There is over 1 PB in data sets here that we can choose from. We would need to pitch in for some cloud computing resources (I know we are all students and strapped for cash, so this may have to be excluded on this basis) however they seem like really cool and complex data sets (and not all of them are multi-terabytes in size). 
