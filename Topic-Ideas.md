@@ -18,6 +18,9 @@ To get us started, Mark has found some APIs which can help us come up with ideas
 * https://www.computersciencezone.org/50-most-useful-apis-for-developers/
 * Google Maps API: https://developers.google.com/maps/ to be useful, this would need to be combined with other data, but I have found it can come in very useful.
 * Twitter API: https://developer.twitter.com/en/docs. 
+* Transport NSW Data : https://opendata.transport.nsw.gov.au/documentation
+![](https://opendata.transport.nsw.gov.au/themes/open_data_portal/logo.png)
+* 
 ***
 ***
 
