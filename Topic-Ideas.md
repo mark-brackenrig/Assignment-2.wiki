@@ -107,11 +107,23 @@ Analysis of unstructured data
 #### Contacts for expert advice
 Direct access: advocacy (PIAC), ombudsman (EWON) 
 Indirect access: policy makers (Dpt of Energy), community and not for profit organisations and a range of energy retailers.
+
+#### Background / related info
+
+DX: info about [energy consumption peak](https://aws.amazon.com/summits/sydney/on-demand-17/) watch 5 min from 23:10 to 28:10 
+
+DX: gov does have some [data](https://industry.gov.au/Office-of-the-Chief-Economist/Publications/Pages/Australian-energy-statistics.aspx#) but only at a summary higher level grain 
+
+MA: information about Power of Choice
+* [AEMC report on the possible](https://www.aemc.gov.au/sites/default/files/content/7e8958df-f12b-42e2-aa7e-998ebf62a0cb/Investigation-of-existing-and-plausible-future-demand-side-participation-in-the-NEM-%28Futura-Consulting%29.PDF)
+* [AEMC report on efficient price signals to consumers](https://www.aemc.gov.au/sites/default/files/content/7ae614fc-309d-4855-a453-76c01a6dcdd4/Investigation-of-the-efficient-operation-of-price-signals-in-the-NEM-%28PricewaterhouseCoopers%29.PDF)
+* [Power of Choice (PoC) main page](https://www.aemc.gov.au/markets-reviews-advice/power-of-choice-stage-3-dsp-review) https://www.aemc.gov.au/markets-reviews-advice/power-of-choice-stage-3-dsp-review
+* [Overview page of PoC and it's follow-up activities](https://www.aemc.gov.au/our-work/our-current-major-projects/power-choice) 
+
+MA: [Gamification in energy sector](http://energyconsumersaustralia.com.au/projects/foresighting-forum/) Click on the presentation by Rebekah Russell-Bennett from QUT.
+
 ***
 
-
-
-***
 ## Hotel Reviews in Europe
 ### Data sources
 * https://www.kaggle.com/jiashenliu/515k-hotel-reviews-data-in-europe
