@@ -31,8 +31,8 @@ Action Items (Will be loaded into Github Projects)
 
 1.	Danny Create G drive dataset storage and share space
 2.	Mary Upload the dataset
-3.**	Everyone explores the dataset
-4.**	Everyone thinks of two regression models/questions can be used on this dataset
+3.	**Everyone** explores the dataset
+4.	**Everyone** thinks of two regression models/questions can be used on this dataset
 4.	Danny complete the meeting minutes
 5.	Mary updated her notes on the minutes
 6.	Martin brief Lynda with the meeting.
