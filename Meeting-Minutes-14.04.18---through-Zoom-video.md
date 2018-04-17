@@ -34,5 +34,50 @@ Action Items (Will be loaded into Github Projects)
 3.	**Everyone** explores the dataset
 4.	**Everyone** thinks of two regression models/questions can be used on this dataset
 4.	Danny complete the meeting minutes
-5.	Mary updated her notes on the minutes
+5.	Mary updated her notes on the minutes  [see below - MA]
 6.	Martin brief Lynda with the meeting.
+
+
+### Summarising where we got to last night ...
+
+Desirable data acquisition methods include:
+  * API
+  * Google direction
+  * json
+  * xml
+  * webscraping
+  * parsing documents
+
+R skills we should be trying to demonstrate mastery of: 
+  * text mining
+  * functional programming
+
+Platforms we should consider using:
+  * AWS
+
+## Current priorities:
+ * define our broad research question-> based around target and factors to investigate
+  * confirm appropriate data sets
+ * demonstrate accessibility of data set 
+  * define set of research questions for the project
+  * set a timeline with milestones
+
+## Data sourcing tasks to be reallocated / re-allocated:
+from last night + some more suggestions
+  * AirBnB
+    * listings
+    * ratings
+    * feedback
+  * benchmarks 
+    * prices (average price by class of accommodation, by location)
+    * satisfaction (tourism surveys)
+  * list of things that might influence price / rating 
+    * transport, attractions, food, atm, shops etc
+  * distances to these things
+  * weather data 
+    * temp/rain by location
+    * unusual weather events by location
+  * other factors 
+    * building age (eg: contruction type, density)
+    * ... others ??? ...
+
