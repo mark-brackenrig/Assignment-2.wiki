@@ -3,12 +3,24 @@ ____
 
 ### Files in GitHub repo
 
-A range of domestic and international visitor stats 
-* [click here](https://github.com/mark-brackenrig/Assignment-2) to find them
+A range of stats
+* Domestic/Intl visitors
+* Visitor profiles by Sydney tourist areas
+* Accommodation occupancy and price
+* link to files: [click here](https://github.com/mark-brackenrig/Assignment-2) 
+* file info: [Summary_TourismArchive_files.xls](https://github.com/mark-brackenrig/Assignment-2/blob/master/Summary_TourismArchive_files.xlsx) for a summary of whats' available
 
-### Files on Gdrive
+### Files on G-drive
 
 none
+
+### Other
+
+* Spreadsheet with list of links and descriptions [Links_to_Scrape_or_Mine.xlsx](https://github.com/mark-brackenrig/Assignment-2/blob/master/Links_to_Scrape_or_Mine.xlsx)
+
+* Tourism Research Australia (TRA) database (access via [UTS libary link](http://databases.lib.uts.edu.au/search_databases.py?search=tourism+research+australia+database) + student login)
+
+
 
 ### Linking ideas
 
@@ -18,10 +30,14 @@ none
 ____
 ## Weather (BOM)
 
-### Files in our repo
+### Files in GitHub repo
 none
 
-### Files on Gdrive
+### Files on G-drive
+none
+
+### Other
+
 none
 
 ### Linking ideas
