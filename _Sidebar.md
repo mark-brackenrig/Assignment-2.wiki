@@ -18,9 +18,11 @@
 * [Meeting Minutes - 9.04.18](https://github.com/mark-brackenrig/Assignment-2/wiki/Meeting-Minutes---9.04.18)
 * [Meeting Minutes - 8.04.18](https://github.com/mark-brackenrig/Assignment-2/wiki/Meeting-Minutes---8.04.18)
 
-**Repo Help**
+**Repo & Project Help**
 
 * [Git Branching Model](https://github.com/mark-brackenrig/Assignment-2/wiki/Git-Branching-Model)
+
+* [Keywords for Closed Issues](https://help.github.com/articles/closing-issues-using-keywords/)
 
 **Ideation**
 
