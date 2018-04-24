@@ -1,11 +1,11 @@
 # Group meeting at UTS (organised by Danny - thanks for booking the room and us!)
-**Date: 5.30pm, 23-4-18**   [AirBnB Ideas](https://github.com/mark-brackenrig/Assignment-2/wiki/AirBnB---Ideas)[AirBnB Ideas](https://github.com/mark-brackenrig/Assignment-2/wiki/AirBnB---Ideas)[AirBnB Ideas](https://github.com/mark-brackenrig/Assignment-2/wiki/AirBnB---Ideas)[AirBnB Ideas](https://github.com/mark-brackenrig/Assignment-2/wiki/AirBnB---Ideas)
+**Date: 5.30pm, 23-4-18**   
 Present: Danny, Martin, MA, Mark(2nd hr onwards)   
 Absent: Linda
 
 ### Minutes
 1. Discussed ideas for specific research questions 
-* refer to 'Questions to include or reject.doc' under AirBnB Ideas in the wiki
+* refer to '**Questions to include or reject.doc**' under [AirBnB Ideas](https://github.com/mark-brackenrig/Assignment-2/wiki/AirBnB---Ideas) in the wiki
 * We got on a real roll with working through the proposed questions and re-defining our area of research.  
 * agreed to use this list in the report
 	
@@ -18,6 +18,7 @@ _In the proposal, summarise all questions explored, detail those that form our s
 * Specific focus on either the opportunities around business uptake of AirBnB or developing govt incentives for AirBnB to support community concerns. 
 
 3. Reviewed the Project proposal template
+* follow '**Project Documentation**' link on the wiki home page.
 * well received and provided a scaffold to keep our discussions on target
 * agreed everyone should make an individual attempt to complete each section as thoroughly our interests and strengths allow.
 * to be compiled in a group effort at next meeting
@@ -28,7 +29,7 @@ _In the proposal, summarise all questions explored, detail those that form our s
 * discussed potential bias in the AirBnB scrapes and considerations for deriving insights from this dataset
 
 5. Discussed approaches for consistency when coding and accessing data sources
-* refer to 'Data consistency guidelines' under Repo and Project Help the wiki
+* refer to '**Data consistency guidelines**' under Repo and Project Help on the wiki home page.
 
 ## Actions:
 
