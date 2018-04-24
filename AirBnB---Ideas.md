@@ -1,1 +1,24 @@
-# Questions to include or reject
+# Group Questions and ideas
+
+List of questions to include or reject, also ideas from meeting 23-04-2018.
+
+### Action: 
+Please download [Questions to include or reject.doc](https://github.com/mark-brackenrig/Assignment-2/blob/master/Questions%20to%20include%20or%20reject.docx) and provide feedback.
+
+***
+
+# Older contributions
+
+## Possible factors for our questions
+
+AirBnB has a range of **marketing channels** that property owners can subscribe to
+- Can we see which properties advertise?
+- Can we use this as a factor for listing price?
+
+**Sentiment** about AirBnB
+- _Inside AirBnB_ has an interesting bias ... read the [Behind](http://insideairbnb.com/behind.html) page
+
+AirBnB property owners and **Facebook breach** with Cambria Analytica 
+- Can we find out if Australian property owners were been included?
+- Idea was prompted by this comment on ProductHunt [Couldn't Resist - @airbnb is using Google Forms to collect API requester's details on www.airbnb.com/partner #LEAN]([https://www.producthunt.com/posts/airbnb-official-api)_
+
