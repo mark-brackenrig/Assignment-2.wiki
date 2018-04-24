@@ -6,6 +6,14 @@ List of questions to include or reject, also ideas from meeting 23-04-2018.
 Please download [Questions to include or reject.doc](https://github.com/mark-brackenrig/Assignment-2/blob/master/Questions%20to%20include%20or%20reject.docx) and provide feedback.
 
 ***
+# Links to background info
+
+### 'Business Ready' badge
+
+* Forbes article -"That's an extremely sharp increase in only two years"](https://www.forbes.com/sites/johnnyjet/2017/08/22/are-business-travelers-using-airbnb/#2077250a4ddf)
+* Summary by tnooz - [“Business Travel Ready,” a program that aims to provide business travelers with the most appropriate accommodations. It also offers a range of tools for corporate travel managers.](https://www.tnooz.com/article/airbnbs-new-business-travel-program-offers-all-the-comforts-of-home/)
+
+***
 
 # Older contributions
 
