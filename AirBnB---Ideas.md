@@ -10,8 +10,9 @@ Please download [Questions to include or reject.doc](https://github.com/mark-bra
 
 ### 'Business Ready' badge
 
-* Forbes article -"That's an extremely sharp increase in only two years"](https://www.forbes.com/sites/johnnyjet/2017/08/22/are-business-travelers-using-airbnb/#2077250a4ddf)
+* Forbes article -[That's an extremely sharp increase in only two years"](https://www.forbes.com/sites/johnnyjet/2017/08/22/are-business-travelers-using-airbnb/#2077250a4ddf)
 * Summary by tnooz - [“Business Travel Ready,” a program that aims to provide business travelers with the most appropriate accommodations. It also offers a range of tools for corporate travel managers.](https://www.tnooz.com/article/airbnbs-new-business-travel-program-offers-all-the-comforts-of-home/)
+* CBNC article - ["the average duration for a business trip on Airbnb is considerably higher than the average business trip duration of three days, according to a study by Travel Leaders Corporate"](https://www.cnbc.com/2016/09/14/airbnb-pushes-corporate-travel-as-google-and-morgan-stanley-allow-employees-to-use-platform.html)
 
 ***
 
