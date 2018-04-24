@@ -18,7 +18,7 @@ _In the proposal, summarise all questions explored, detail those that form our s
 * Specific focus on either the opportunities around business uptake of AirBnB or developing govt incentives for AirBnB to support community concerns. 
 
 3. Reviewed the Project proposal template
-* follow '**Project Documentation**' link on the wiki home page.
+* follow '**Project Documentation**' link on the wiki home page. **Important: updated 12:15 24/4/2018**
 * well received and provided a scaffold to keep our discussions on target
 * agreed everyone should make an individual attempt to complete each section as thoroughly our interests and strengths allow.
 * to be compiled in a group effort at next meeting
