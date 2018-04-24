@@ -11,6 +11,7 @@
 **Links & info**
 
 * [AirBnB Data - links](https://github.com/mark-brackenrig/Assignment-2/wiki/AirBnB---links)
+* [AirBnB - ideas](https://github.com/mark-brackenrig/Assignment-2/wiki/AirBnB---Ideas)
 * [Other Data - links and & linking ideas](https://github.com/mark-brackenrig/Assignment-2/wiki/Other-Data---links-&-linking-ideas)
 
 **Minutes**
