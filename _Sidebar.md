@@ -20,6 +20,7 @@
 
 **Repo & Project Help**
 
+* [Data Consistency Guidelines](https://github.com/mark-brackenrig/Assignment-2/wiki/Data-Consistency-Guidelines)
 * [Git Branching Model](https://github.com/mark-brackenrig/Assignment-2/wiki/Git-Branching-Model)
 * [Keywords for Closed Issues](https://help.github.com/articles/closing-issues-using-keywords/)
 
