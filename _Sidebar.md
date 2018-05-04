@@ -12,7 +12,7 @@
 * [Other Data - links and & linking ideas](https://github.com/mark-brackenrig/Assignment-2/wiki/Other-Data---links-&-linking-ideas)
 
 **Minutes**
-* [Meeting Minutes 03-05-18](https://github.com/mark-brackenrig/Assignment-2/wiki/Meeting-Minutes---03.05.18)
+* [Meeting Minutes 03.05.18](https://github.com/mark-brackenrig/Assignment-2/wiki/Meeting-Minutes---03.05.18)
 * [Meeting Minutes 23.04.18](https://github.com/mark-brackenrig/Assignment-2/wiki/Meeting-Minutes---23.04.18)
 * [Meeting Minutes 14.04.18](https://github.com/mark-brackenrig/Assignment-2/wiki/Meeting-Minutes-14.04.18---through-Zoom-video)
 * [Meeting Minutes - 9.04.18](https://github.com/mark-brackenrig/Assignment-2/wiki/Meeting-Minutes---9.04.18)
