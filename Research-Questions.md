@@ -18,7 +18,7 @@ from those who are not Business Ready?”
 Post the question(s) / area you are working on here ...
 
 ### Linda
-xxx
+Questions 5 & 6
 
 ### Danny
 xxx
