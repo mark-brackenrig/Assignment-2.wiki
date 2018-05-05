@@ -27,7 +27,7 @@ xxx
 xxx
 
 ### Mark
-Questions 2 & 6. Both require an estimation of occupancy rate so we dont double up.
+Questions 2 & 4.
 
 ### MA
 4/4: Questions 1 &3.  Also, identifying regions of TRA and ABS workbooks to support longitudinal questions.
